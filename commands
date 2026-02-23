@@ -1,0 +1,45 @@
+mover CamaraDeterminales al escritorio, inicial con doble click, seleccionar carpeta
+
+
+Captura de registros SPC hub 
+
+Correr en terminal: 
+rust: 
+curl https://sh.rustup.rs -sSf | sh
+
+confirm: 
+rustc --version
+cargo --version
+run:
+sudo apt update
+sudo apt install -y \
+  libwebkit2gtk-4.1-dev \
+  build-essential \
+  curl \
+  wget \
+  file \
+  libxdo-dev \
+  libssl-dev \
+  libgtk-3-dev \
+  libayatana-appindicator3-dev \
+  librsvg2-dev
+
+npm run tauri dev
+npm run tauri build
+
+install nodejs & npm 
+
+sudo apt update
+sudo apt upgrade -y
+sudo apt install nodejs npm -y
+curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
+sudo apt install -y nodejs
+
+confirmar: 
+node -v
+npm -v
+sudo apt install curl -y
+
+
+en projecto: 
+npm install
